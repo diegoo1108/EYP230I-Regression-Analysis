@@ -81,15 +81,15 @@ The analysis shows that some of the classical regression assumptions are not ful
 
 ```text
 .
-├── <project_report>.pdf
-├── <analysis_code>
+├── Proyecto AR.pdf
+├── Modelo_AR.R
 └── README.md
 ```
 
 ### Files
 
-* **Project report (`.pdf`)** — Summary of the project, including the motivation, data preparation, methodology, statistical analysis, results, and conclusions.
-* **Code** — Scripts/notebooks used for data processing, model construction, statistical analysis, and visualization.
+* **Proyecto AR.pdf** — Summary of the project.
+* **Modelo_AR.R** — Scripts/notebooks used for data processing, model construction, statistical analysis, and visualization.
 * **`README.md`** — Repository documentation.
 
 ## Authors
